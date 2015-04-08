@@ -1,15 +1,56 @@
 Welcome to the kafka-python wiki!!
 
-python module kafka install
+Install
 
-1.#wget "https://pypi.python.org/packages/source/k/kafka-python/kafka-python-0.9.3.tar.gz"
+Install with your favorite package manager
+Latest Release
 
-2.#tar zxf kafka-python-0.9.3.tar.gz
+Pip:
 
-3.#cd kafka-python-0.9.3
+pip install kafka-python
 
-4.#python setup.py  install
+Releases are also listed at https://github.com/mumrah/kafka-python/releases
+Bleeding-Edge
 
-check 
+git clone https://github.com/mumrah/kafka-python
+pip install ./kafka-python
 
-5.#python -c "import kafka"      #There are no errors proved successful installation
+Setuptools:
+
+git clone https://github.com/mumrah/kafka-python
+easy_install ./kafka-python
+
+Using setup.py directly:
+
+git clone https://github.com/mumrah/kafka-python
+cd kafka-python
+python setup.py install
+
+Optional Snappy install
+Install Development Libraries
+
+Download and build Snappy from http://code.google.com/p/snappy/downloads/list
+
+Ubuntu:
+
+apt-get install libsnappy-dev
+
+OSX:
+
+brew install snappy
+
+From Source:
+
+wget http://snappy.googlecode.com/files/snappy-1.0.5.tar.gz
+tar xzvf snappy-1.0.5.tar.gz
+cd snappy-1.0.5
+./configure
+make
+sudo make install
+
+Install Python Module
+
+Install the python-snappy module
+
+pip install python-snappy
+
