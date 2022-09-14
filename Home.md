@@ -1,6 +1,9 @@
 # Welcome to the kafka-python wiki!!
 
 ## Install
+[Download windows installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
+
+
 
 Install with your favorite package manager
 
