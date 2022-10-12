@@ -1,10 +1,6 @@
 # Welcome to the kafka-python wiki!!
 
 ## Install
-[Download windows installer](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
-
-
-
 Install with your favorite package manager
 
 ### Latest Release
