@@ -9,7 +9,7 @@ Install with your favorite package manager
 
     `pip install kafka-python`
 
-- Releases are also listed at https://github.com/mumrah/kafka-python/releases
+- Releases are also listed at [https://github.com/mumrah/kafka-python/releases](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 Bleeding-Edge
 
     ```bash
